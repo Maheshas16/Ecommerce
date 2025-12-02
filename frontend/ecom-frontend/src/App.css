@@ -1,0 +1,56 @@
+.formInputField{
+    width: 250px;
+}
+
+.flexJustify{
+    display: flex;
+    flex-direction: column;
+    justify-content: center !important;
+    gap: 5px;
+}
+
+.mlForm{
+    margin-left: 60px;
+}
+
+.regForm{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 50px;
+}
+
+.regInputField{
+    width: 400px;
+}
+
+.regGap{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.regButton{
+    margin-top: 10px;
+}
+
+.textDeco{
+text-decoration: none !important;
+color: black;
+}
+
+.justifyContent{
+    display: flex;
+    justify-content: center;
+}
+
+.flex{
+    display: flex;
+    gap: 300px;
+}
+
+.tableBorder{
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
